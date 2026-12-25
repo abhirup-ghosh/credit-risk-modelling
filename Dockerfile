@@ -1,5 +1,5 @@
-# Using an official Python3.7 runtime as a parent image
-FROM python:3.7
+# Using an official Python 3.11 runtime as a parent image
+FROM python:3.11
 
 # Copying the current directory contents into the container
 COPY . /home/project
